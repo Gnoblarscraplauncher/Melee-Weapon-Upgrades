@@ -1,0 +1,41 @@
+{
+  "id": "melee-weapon-upgrades",
+  "title": "Melee Weapon Upgrades",
+  "version": "1.0.0",
+  "manifest": "https://github.com/Gnoblarscraplauncher/Melee-Weapon-Upgrades/releases/latest/download/module.json",
+  "download": "https://github.com/Gnoblarscraplauncher/Melee-Weapon-Upgrades/releases/download/1.0.0/module.zip",
+
+  "compatibility": {
+    "minimum": "11",
+    "verified": "11"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Zaine",
+      "flags": {}
+    }
+  ],
+  "packs": [
+    {
+      "name": "melee-weapon-upgrades",
+      "label": "Melee Weapon Upgrades",
+      "path": "packs/melee-weapon-upgrades",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "cyberpunk-red-core",
+      "flags": {}
+    }
+  ]
+}
